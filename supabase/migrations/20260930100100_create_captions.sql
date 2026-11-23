@@ -1,0 +1,2 @@
+-- Historical empty migration. Keep this file to match remote migration history.
+-- The captions table is created by 20261014000000_create_user_captions.sql.

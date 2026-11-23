@@ -1,0 +1,3 @@
+-- Historical empty migration. Keep this file to match remote migration history.
+-- The writing_profiles table is created by
+-- 20261014000001_create_user_writing_profiles.sql.
